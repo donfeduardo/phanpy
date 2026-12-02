@@ -35,7 +35,12 @@ const advertisedFeatures = {
   '@akkoma/bubble-timeline': 'bubble_timeline',
 };
 
-const supportsCache = {};
+let supportsCache = {};
+
+// Instance data can arrive late
+export function clearSupportsCache() {
+  supportsCache = {};
+}
 
 const semverExtract = /^\d+\.\d+(\.\d+)?/;
 const atSoftwareSlashMatch = /^@([a-z]+)\//i;
