@@ -1019,7 +1019,7 @@ msgstr "Exit"
 #: src/pages/collection.jsx:288
 #: src/pages/hashtag.jsx:232
 #: src/pages/list.jsx:171
-#: src/pages/public.jsx:175
+#: src/pages/public.jsx:177
 #: src/pages/scheduled-posts.jsx:89
 #: src/pages/status.jsx:1627
 #: src/pages/trending.jsx:474
@@ -3548,7 +3548,7 @@ msgid "Nothing to see here yet."
 msgstr ""
 
 #: src/pages/account-statuses.jsx:654
-#: src/pages/public.jsx:158
+#: src/pages/public.jsx:160
 #: src/pages/trending.jsx:452
 msgid "Unable to load posts"
 msgstr ""
@@ -4149,12 +4149,12 @@ msgid "{hashtagTitle}"
 msgstr ""
 
 #: src/pages/hashtag.jsx:210
-#: src/pages/public.jsx:153
+#: src/pages/public.jsx:155
 msgid "This timeline is disabled on this server."
 msgstr "This timeline is disabled on this server."
 
 #: src/pages/hashtag.jsx:212
-#: src/pages/public.jsx:155
+#: src/pages/public.jsx:157
 msgid "Login required to see posts from this server."
 msgstr "Login required to see posts from this server."
 
@@ -4224,25 +4224,25 @@ msgid "Add to Shortcuts"
 msgstr ""
 
 #: src/pages/hashtag.jsx:521
-#: src/pages/public.jsx:207
+#: src/pages/public.jsx:209
 #: src/pages/trending.jsx:481
 msgid "Enter a new server e.g. \"mastodon.social\""
 msgstr "Enter a new server e.g. \"mastodon.social\""
 
 #: src/pages/hashtag.jsx:524
-#: src/pages/public.jsx:210
+#: src/pages/public.jsx:212
 #: src/pages/trending.jsx:484
 msgid "Invalid server"
 msgstr "Invalid server"
 
 #: src/pages/hashtag.jsx:538
-#: src/pages/public.jsx:226
+#: src/pages/public.jsx:228
 #: src/pages/trending.jsx:496
 msgid "Go to another server…"
 msgstr "Go to another server…"
 
 #: src/pages/hashtag.jsx:551
-#: src/pages/public.jsx:239
+#: src/pages/public.jsx:241
 #: src/pages/trending.jsx:507
 msgid "Go to my server (<0>{currentInstance}</0>)"
 msgstr "Go to my server (<0>{currentInstance}</0>)"
@@ -4469,43 +4469,43 @@ msgstr ""
 msgid "Dismissed"
 msgstr ""
 
-#: src/pages/public.jsx:32
+#: src/pages/public.jsx:30
 msgid "Local timeline ({instance})"
 msgstr ""
 
-#: src/pages/public.jsx:33
+#: src/pages/public.jsx:31
 msgid "Bubble timeline ({instance})"
 msgstr "Bubble timeline ({instance})"
 
-#: src/pages/public.jsx:34
+#: src/pages/public.jsx:32
 msgid "Federated timeline ({instance})"
 msgstr ""
 
-#: src/pages/public.jsx:134
+#: src/pages/public.jsx:136
 msgid "Local timeline"
 msgstr ""
 
-#: src/pages/public.jsx:135
+#: src/pages/public.jsx:137
 msgid "Bubble timeline"
 msgstr "Bubble timeline"
 
-#: src/pages/public.jsx:136
+#: src/pages/public.jsx:138
 msgid "Federated timeline"
 msgstr ""
 
-#: src/pages/public.jsx:156
+#: src/pages/public.jsx:158
 msgid "No one has posted anything yet."
 msgstr ""
 
-#: src/pages/public.jsx:183
+#: src/pages/public.jsx:185
 msgid "Switch to Local"
 msgstr "Switch to Local"
 
-#: src/pages/public.jsx:191
+#: src/pages/public.jsx:193
 msgid "Switch to Bubble"
 msgstr "Switch to Bubble"
 
-#: src/pages/public.jsx:199
+#: src/pages/public.jsx:201
 msgid "Switch to Federated"
 msgstr "Switch to Federated"
 

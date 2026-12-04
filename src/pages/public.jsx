@@ -20,14 +20,12 @@ const LIMIT = 20;
 function Public({ variant = 'federated', columnMode, ...props }) {
   const { t } = useLingui();
   const snapStates = useSnapshot(states);
+  const isLocal = variant === 'local';
   const params = columnMode ? {} : useParams();
-
   const { masto, authenticated, instance } = api({
     instance: props?.instance || params.instance,
   });
-
   const { masto: currentMasto, instance: currentInstance } = api();
-
   const title = {
     local: t`Local timeline (${instance})`,
     bubble: t`Bubble timeline (${instance})`,
@@ -40,17 +38,22 @@ function Public({ variant = 'federated', columnMode, ...props }) {
     federated: `/:instance?/p`,
   }[variant];
   useTitle(title, path);
-
   // const navigate = useNavigate();
   const latestItem = useRef();
 
   // TODO: this switches depending on our current instance, and not the instance we're viewing
   let endpoint;
-  if (supports('@akkoma/bubble-timeline')) {
+  if (supports('@akkoma/bubble-timeline') && variant === 'bubble') {
     endpoint = masto.v1.timelines.bubble;
   } else {
     endpoint = masto.v1.timelines.public;
   }
+
+  const publicIterator = useRef();
+  if (publicIterator.endpoint && publicIterator.endpoint != endpoint) {
+    publicIterator.current = undefined;
+  }
+  publicIterator.endpoint = endpoint;
 
   // Timeline access: public, authenticated, disabled
   const [timelineAccess, setTimelineAccess] = useState(null);
@@ -58,13 +61,12 @@ function Public({ variant = 'federated', columnMode, ...props }) {
   const requiresAuth = timelineAccess === 'authenticated';
   const isPrivate = requiresAuth && !authenticated;
 
-  const publicIterator = useRef();
   async function fetchPublic(firstLoad) {
     if (firstLoad || !publicIterator.current) {
       // TODO: same as above for Pixelfed here
       const access = await checkTimelineAccess({
         feed: 'liveFeeds',
-        feedType: isLocal ? 'local' : 'remote',
+        feedType: variant,
         instance,
       });
       setTimelineAccess(access);
